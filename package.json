@@ -1,0 +1,18 @@
+{
+  "name": "three-bounce-grid",
+  "version": "0.1.0",
+  "description": "Bake reflected light from colored panels into a Three.js 3D texture in a web worker.",
+  "type": "module",
+  "exports": "./index.js",
+  "files": [
+    "index.js",
+    "worker.js",
+    "bake.js"
+  ],
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "peerDependencies": {
+    "three": "0.180.0"
+  }
+}
